@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CERJA — Nodo de Entretenimiento, Comercio y BAC (@cristianrivasjr)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;600;700&family=Anton&family=Cherry+Cream+Soda&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg-noche:#121A36;--bg-profundo:#14123A;--bg-panel:#182246;--bg-card:#1E2B57;--oro:#F6B93B;--turquesa:#6FDBEF;--magenta:#E84A65;--menta:#85C0A5;--texto:#DDE0D8;--texto-suave:#B7BECB;--borde:rgba(111,219,239,.25)}
+    *{box-sizing:border-box}body{margin:0;padding:20px;background:radial-gradient(circle at top right,rgba(232,74,101,.14),transparent 42%),linear-gradient(180deg,var(--bg-profundo),var(--bg-noche));color:var(--texto);font-family:"Albert Sans",system-ui,sans-serif;line-height:1.55;min-height:100vh}
+    .marco-nodo{max-width:1180px;margin:auto;background:var(--bg-panel);border:1.5px solid var(--borde);border-radius:14px;padding:24px;box-shadow:0 18px 42px rgba(0,0,0,.45)}
+    .barra-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;border-bottom:1px solid var(--borde);padding-bottom:14px;margin-bottom:20px}
+    .sello{font-family:"Cherry Cream Soda",cursive;color:var(--oro);font-size:.95rem}.pildora{display:inline-flex;align-items:center;padding:4px 12px;border-radius:999px;font-size:.8rem;font-weight:700;border:1px solid var(--turquesa);color:var(--turquesa);background:rgba(111,219,239,.1);margin-left:6px}.pildora.premium{border-color:var(--oro);color:var(--oro);background:rgba(246,185,59,.15)}
+    h1{margin:0 0 6px;font-family:"Anton",Impact,sans-serif;font-size:clamp(1.9rem,3.8vw,2.9rem);letter-spacing:1.2px;text-transform:uppercase;color:var(--oro)}.sub{margin:0 0 22px;color:var(--turquesa)}
+    .grid-principal{display:grid;grid-template-columns:1.25fr .95fr;gap:20px;align-items:start}@media(max-width:900px){.grid-principal{grid-template-columns:1fr}}
+    .caja{background:var(--bg-card);border:1px solid var(--borde);border-radius:10px;padding:18px;margin-bottom:18px}.caja-destacada{border-color:var(--oro);background:linear-gradient(155deg,rgba(30,43,87,.96),rgba(20,18,58,.96))}
+    h2{margin:0 0 12px;font-family:"Anton",sans-serif;letter-spacing:.8px;text-transform:uppercase;color:var(--oro);font-size:1.22rem}
+    .tarjeta-media{display:grid;grid-template-columns:150px 1fr;gap:16px;align-items:center;background:rgba(18,26,54,.72);border:1px solid rgba(246,185,59,.45);border-radius:10px;padding:14px}@media(max-width:600px){.tarjeta-media{grid-template-columns:1fr}}
+    .caratula{height:120px;border-radius:8px;border:2px solid var(--oro);background:linear-gradient(135deg,#14123A 0%,#E84A65 52%,#6FDBEF 100%);display:flex;flex-direction:column;justify-content:space-between;padding:10px;color:#fff;font-weight:700;text-shadow:0 2px 6px rgba(0,0,0,.7)}.caratula small{color:var(--oro);text-transform:uppercase;letter-spacing:.8px;font-size:.72rem}
+    .controles{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}.btn,select,input{font-family:inherit}.btn{background:var(--oro);color:var(--bg-noche);border:none;border-radius:7px;padding:9px 14px;font-weight:700;font-size:.88rem;cursor:pointer}.btn:hover{filter:brightness(1.06)}.btn-ghost{background:transparent;color:var(--turquesa);border:1px solid var(--turquesa)}.btn-magenta{background:var(--magenta);color:#fff}
+    .fila-campo{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-top:10px}label{display:flex;flex-direction:column;gap:4px;font-size:.84rem;color:var(--menta)}input,select{background:var(--bg-noche);color:var(--texto);border:1px solid var(--borde);border-radius:6px;padding:8px 10px;font-size:.9rem}
+    .banner-intervalo{margin-top:12px;padding:12px 14px;border-radius:8px;border:1px dashed var(--magenta);background:rgba(232,74,101,.14);font-size:.88rem}.banner-intervalo.oculto{display:none}.log{margin-top:12px;padding:10px 12px;background:rgba(18,26,54,.85);border-left:3px solid var(--turquesa);border-radius:4px;font-size:.86rem;color:var(--texto-suave);max-height:160px;overflow-y:auto}.log p{margin:0 0 6px}.enlaces-rapidos{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}.enlaces-rapidos a{color:var(--turquesa);text-decoration:none;border:1px solid var(--borde);padding:7px 12px;border-radius:6px;font-size:.86rem;font-weight:700}.enlaces-rapidos a:hover{color:var(--oro);border-color:var(--oro)}
+  </style>
+</head>
+<body>
+  <div class="marco-nodo">
+    <div class="barra-top">
+      <div><span class="sello">CERJA · República de Tenesia</span><span class="pildora" id="badgeUsuario">USUARIO ÚNICO: @cristianrivasjr</span></div>
+      <div><span class="pildora" id="badgePlan">MODO: GRATUITO</span><span class="pildora" id="badgeEstadoCerja">GUARDADO EN CERJA</span></div>
+    </div>
+    <header><h1>NODO CERJA — ENTRETENIMIENTO &amp; COMERCIO</h1><p class="sub">Monitor visual y comercial de usuario único · Tarjeta Multimedia · Agente de Comercio · Cuenta BAC Personal</p></header>
+    <div class="grid-principal">
+      <div>
+        <section class="caja caja-destacada">
+          <h2>1. Tarjeta Multimedia (@cristianrivasjr)</h2>
+          <div class="tarjeta-media">
+            <div class="caratula"><small>RAP ELEGANCIA</small><div>Pulso de Medianoche</div><small>74 BPM · Am · Clave de Fa</small></div>
+            <div>
+              <strong id="tituloPieza">Pulso de Medianoche — Sesión Nocturna</strong>
+              <p id="descPieza" style="margin:6px 0 0;color:var(--texto-suave);font-size:.9rem">Curaduría sonora y visual enlazada al canal @cristianrivasjr, arquitectura CERJA y protocolo CARNAVAL.</p>
+              <div class="fila-campo">
+                <label>Seleccionar pieza multimedia
+                  <select id="selectorPieza" onchange="cambiarPieza()">
+                    <option value="0">Pulso de Medianoche (RAP Elegancia · 74 BPM)</option>
+                    <option value="1">Colors of Honey (Folklore Tenesia · Suno)</option>
+                    <option value="2">CARNAVAL Zambo en Vivo (Ritmo &amp; Percusión)</option>
+                  </select>
+                </label>
+                <label>Canal / Enlace YouTube (@cristianrivasjr)<input id="urlYoutube" type="text" value="https://www.youtube.com/@cristianrivasjr"></label>
+              </div>
+              <div class="controles"><button type="button" class="btn" onclick="reproducirPulso()">Reproducir pulso (Web Audio)</button><button type="button" class="btn btn-ghost" onclick="detenerPulso()">Detener</button><button type="button" class="btn btn-ghost" onclick="registrarVisualizacion()">Registrar visualización</button></div>
+            </div>
+          </div>
+        </section>
+        <section class="caja">
+          <h2>2. Agente de Comercio de Entretenimiento</h2>
+          <div class="fila-campo">
+            <label>Oferta o activo de entretenimiento
+              <select id="ofertaComercio">
+                <option value="Pase Sesión RAP Elegancia + Partitura ABC">Pase Sesión RAP Elegancia + Partitura ABC</option>
+                <option value="Pack Visual CARNAVAL / @cristianrivasjr">Pack Visual CARNAVAL / @cristianrivasjr</option>
+                <option value="Acceso Directo Catálogo y Escena Tenesia">Acceso Directo Catálogo y Escena Tenesia</option>
+              </select>
+            </label>
+            <label>Monto de intercambio (HNL / USD)<input id="montoComercio" type="text" value="L. 250.00 / $10.00"></label>
+          </div>
+          <div class="controles"><button type="button" class="btn btn-magenta" onclick="ejecutarAgenteComercio()">Activar Agente de Comercio</button><button type="button" class="btn btn-ghost" onclick="guardarEnCerja()">Guardar Nodo en CERJA</button><button type="button" class="btn btn-ghost" onclick="exportarJsonCerja()">Exportar JSON CERJA</button></div>
+          <div id="bannerIntervalo" class="banner-intervalo"><strong>Intervalo de Comercio (Modo Gratuito):</strong> Ventana promocional activa cada <span id="frecuenciaTexto">3</span> ciclos. Próximo intervalo en <span id="contadorIntervalo">3</span> acción(es).</div>
+          <div class="log" id="bitacoraNodo" aria-live="polite"><p>[CERJA] Nodo inicializado bajo filtro de usuario único: @cristianrivasjr.</p></div>
+        </section>
+      </div>
+      <div>
+        <section class="caja">
+          <h2>3. Modos Gratuito / Premium y Cuenta BAC</h2>
+          <div class="fila-campo">
+            <label>Modo de uso del nodo<select id="selectorModo" onchange="aplicarModo()"><option value="gratuito">Gratuito (con intervalos de comercio)</option><option value="premium">Premium (sin intervalos comerciales estándar)</option></select></label>
+            <label>Intervalo de comercio (cada N acciones)<input id="intervaloAcciones" type="number" min="1" max="10" value="3" onchange="aplicarModo()"></label>
+          </div>
+          <div class="fila-campo" style="margin-top:14px">
+            <label>Titular de Cuenta BAC (Personal)<input id="titularBac" type="text" value="Cristian Edgardo Rivas Jiménez (@cristianrivasjr)"></label>
+            <label>Referencia / Alias de Cuenta BAC Personal<input id="aliasBac" type="text" placeholder="Ej. BAC-PERSONAL-CRJ (no ingreses claves)"></label>
+          </div>
+          <div class="controles"><button type="button" class="btn" onclick="vincularCuentaBac()">Guardar Referencia BAC</button><button type="button" class="btn btn-ghost" onclick="dispararIntervaloManual()">Simular Intervalo de Comercio</button></div>
+          <p id="resumenBac" style="margin:12px 0 0;font-size:.88rem;color:var(--texto-suave)">Cuenta BAC personal configurada en modo local de respaldo para @cristianrivasjr.</p>
+          <div class="enlaces-rapidos"><a href="https://www.youtube.com/@cristianrivasjr" target="_blank" rel="noopener noreferrer">YouTube @cristianrivasjr</a><a href="https://www.tiktok.com/@cristianrivas.jr" target="_blank" rel="noopener noreferrer">TikTok @cristianrivas.jr</a></div>
+        </section>
+      </div>
+    </div>
+  </div>
+  <script>
+    const CLAVE_CERJA="CERJA_NODO_ENTRETENIMIENTO_V1";
+    const PIEZAS=[
+      {titulo:"Pulso de Medianoche — Sesión Nocturna",desc:"RAP Elegancia Nocturna a 74 BPM, compás 4/4, base en La menor con lectura en clave de Fa.",freq:110},
+      {titulo:"Colors of Honey — Folklore de Tenesia",desc:"Pieza vocal y atmosférica vinculada al repertorio de @cristianrivasjr y la República de Tenesia.",freq:130.81},
+      {titulo:"CARNAVAL Zambo — Manifestación Pública",desc:"Transición dinámica de energía escénica y percusión integrada al protocolo CARNAVAL en CERJA.",freq:146.83}
+    ];
+    let estado={usuarioUnico:"@cristianrivasjr",piezaIdx:0,modo:"gratuito",intervaloCada:3,accionesEjecutadas:0,visualizaciones:0,titularBac:"Cristian Edgardo Rivas Jiménez (@cristianrivasjr)",aliasBac:"BAC-PERSONAL-CRJ",guardadoEnCerja:true};
+    let audioCtx=null,timerAudio=null;
+    function escribirLog(msg){const box=document.getElementById("bitacoraNodo"),p=document.createElement("p"),hora=new Date().toLocaleTimeString([],{hour:"2-digit",minute:"2-digit",second:"2-digit"});p.textContent="["+hora+"] "+msg;box.prepend(p)}
+    function guardarEnCerja(){estado.piezaIdx=Number(document.getElementById("selectorPieza").value)||0;estado.modo=document.getElementById("selectorModo").value;estado.intervaloCada=Math.max(1,Number(document.getElementById("intervaloAcciones").value)||3);estado.titularBac=document.getElementById("titularBac").value.trim()||"@cristianrivasjr";estado.aliasBac=document.getElementById("aliasBac").value.trim()||"BAC-PERSONAL-CRJ";estado.guardadoEnCerja=true;try{localStorage.setItem(CLAVE_CERJA,JSON.stringify(estado));document.getElementById("badgeEstadoCerja").textContent="GUARDADO EN CERJA";escribirLog("Estado del nodo guardado en CERJA ("+estado.modo.toUpperCase()+").")}catch(e){escribirLog("Aviso: no fue posible escribir en localStorage.")}}
+    function cargarDesdeCerja(){try{const raw=localStorage.getItem(CLAVE_CERJA);if(!raw)return;const saved=JSON.parse(raw);estado=Object.assign({},estado,saved);document.getElementById("selectorPieza").value=String(estado.piezaIdx||0);document.getElementById("selectorModo").value=estado.modo||"gratuito";document.getElementById("intervaloAcciones").value=String(estado.intervaloCada||3);document.getElementById("titularBac").value=estado.titularBac||"";document.getElementById("aliasBac").value=estado.aliasBac||""}catch(e){}}
+    function cambiarPieza(){const idx=Number(document.getElementById("selectorPieza").value)||0;estado.piezaIdx=idx;const p=PIEZAS[idx]||PIEZAS[0];document.getElementById("tituloPieza").textContent=p.titulo;document.getElementById("descPieza").textContent=p.desc;guardarEnCerja()}
+    function aplicarModo(){estado.modo=document.getElementById("selectorModo").value;estado.intervaloCada=Math.max(1,Number(document.getElementById("intervaloAcciones").value)||3);const badge=document.getElementById("badgePlan"),banner=document.getElementById("bannerIntervalo");document.getElementById("frecuenciaTexto").textContent=String(estado.intervaloCada);const faltantes=estado.intervaloCada-(estado.accionesEjecutadas%estado.intervaloCada);document.getElementById("contadorIntervalo").textContent=String(faltantes===0?estado.intervaloCada:faltantes);if(estado.modo==="premium"){badge.textContent="MODO: PREMIUM";badge.classList.add("premium");banner.classList.add("oculto")}else{badge.textContent="MODO: GRATUITO";badge.classList.remove("premium");banner.classList.remove("oculto")}guardarEnCerja()}
+    function verificarIntervaloComercio(){estado.accionesEjecutadas+=1;if(estado.modo==="gratuito"&&estado.accionesEjecutadas%estado.intervaloCada===0)dispararIntervaloManual();else aplicarModo()}
+    function dispararIntervaloManual(){const oferta=document.getElementById("ofertaComercio").value;escribirLog("INTERVALO DE COMERCIO: Promoción activa para '"+oferta+"' en nodo @cristianrivasjr.");aplicarModo()}
+    function ejecutarAgenteComercio(){const oferta=document.getElementById("ofertaComercio").value,monto=document.getElementById("montoComercio").value,destino=estado.aliasBac||"Cuenta BAC Personal";escribirLog("Agente de Comercio: oferta '"+oferta+"' ("+monto+") enrutada a "+destino+".");verificarIntervaloComercio()}
+    function vincularCuentaBac(){guardarEnCerja();document.getElementById("resumenBac").textContent="Cuenta BAC Personal vinculada: "+estado.titularBac+" · Ref: "+estado.aliasBac+".";escribirLog("Referencia de Cuenta BAC Personal actualizada para @cristianrivasjr.")}
+    function registrarVisualizacion(){estado.visualizaciones+=1;const p=PIEZAS[estado.piezaIdx]||PIEZAS[0];escribirLog("Visualización #"+estado.visualizaciones+" registrada en '"+p.titulo+"' (Usuario único: @cristianrivasjr).");verificarIntervaloComercio()}
+    function detenerPulso(){if(timerAudio){clearInterval(timerAudio);timerAudio=null}escribirLog("Pulso de audio detenido.")}
+    function reproducirPulso(){detenerPulso();const Ctx=window.AudioContext||window.webkitAudioContext;if(!Ctx)return;if(!audioCtx)audioCtx=new Ctx();if(audioCtx.state==="suspended")audioCtx.resume();const p=PIEZAS[estado.piezaIdx]||PIEZAS[0],pasoMs=Math.round((60/74)*1000*2);escribirLog("Reproduciendo pulso de referencia (74 BPM · Am) para "+p.titulo+".");let paso=0;const sonar=()=>{const ahora=audioCtx.currentTime,osc=audioCtx.createOscillator(),gain=audioCtx.createGain();osc.type="triangle";osc.frequency.setValueAtTime(paso%2===0?p.freq:p.freq*1.5,ahora);gain.gain.setValueAtTime(.0001,ahora);gain.gain.exponentialRampToValueAtTime(.08,ahora+.03);gain.gain.exponentialRampToValueAtTime(.0001,ahora+.65);osc.connect(gain);gain.connect(audioCtx.destination);osc.start(ahora);osc.stop(ahora+.7);paso+=1};sonar();timerAudio=setInterval(sonar,pasoMs);verificarIntervaloComercio()}
+    function exportarJsonCerja(){guardarEnCerja();const blob=new Blob([JSON.stringify({nodo:"CERJA-ENTRETENIMIENTO",data:estado},null,2)],{type:"application/json"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="cerja-nodo-entretenimiento-cristianrivasjr.json";a.click();URL.revokeObjectURL(url);escribirLog("Respaldo JSON de CERJA exportado.")}
+    cargarDesdeCerja();cambiarPieza();aplicarModo();vincularCuentaBac();
+  </script>
+</body>
+</html>
